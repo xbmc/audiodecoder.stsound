@@ -3,10 +3,10 @@
 This is a [Kodi](https://kodi.tv) audio decoder addon for YM files.
 
 [![License: GPL-2.0-or-later](https://img.shields.io/badge/License-GPL%20v2+-blue.svg)](LICENSE.md)
-[![Build and run tests](https://github.com/xbmc/audiodecoder.stsound/actions/workflows/build.yml/badge.svg?branch=Nexus)](https://github.com/xbmc/audiodecoder.stsound/actions/workflows/build.yml)
-[![Build Status](https://dev.azure.com/teamkodi/binary-addons/_apis/build/status/xbmc.audiodecoder.stsound?branchName=Nexus)](https://dev.azure.com/teamkodi/binary-addons/_build/latest?definitionId=16&branchName=Nexus)
-[![Build Status](https://jenkins.kodi.tv/view/Addons/job/xbmc/job/audiodecoder.stsound/job/Nexus/badge/icon)](https://jenkins.kodi.tv/blue/organizations/jenkins/xbmc%2Faudiodecoder.stsound/branches/)
-<!--- [![Build Status](https://ci.appveyor.com/api/projects/status/github/xbmc/audiodecoder.stsound?branch=Nexus&svg=true)](https://ci.appveyor.com/project/xbmc/audiodecoder-stsound?branch=Nexus) -->
+[![Build and run tests](https://github.com/xbmc/audiodecoder.stsound/actions/workflows/build.yml/badge.svg?branch=Q)](https://github.com/xbmc/audiodecoder.stsound/actions/workflows/build.yml)
+[![Build Status](https://dev.azure.com/teamkodi/binary-addons/_apis/build/status/xbmc.audiodecoder.stsound?branchName=Q)](https://dev.azure.com/teamkodi/binary-addons/_build/latest?definitionId=16&branchName=Q)
+[![Build Status](https://jenkins.kodi.tv/view/Addons/job/xbmc/job/audiodecoder.stsound/job/Q/badge/icon)](https://jenkins.kodi.tv/blue/organizations/jenkins/xbmc%2Faudiodecoder.stsound/branches/)
+<!--- [![Build Status](https://ci.appveyor.com/api/projects/status/github/xbmc/audiodecoder.stsound?branch=Q&svg=true)](https://ci.appveyor.com/project/xbmc/audiodecoder-stsound?branch=Q) -->
 
 ## Build instructions
 
